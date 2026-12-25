@@ -4,12 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#07101f" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307101f'/%3E%3Crect x='8' y='8' width='3' height='18' fill='%23fbbf24'/%3E%3Crect x='14.5' y='8' width='3' height='18' fill='%23fbbf24'/%3E%3Crect x='21' y='8' width='3' height='18' fill='%23fbbf24'/%3E%3Crect x='8' y='6' width='7' height='2' fill='%23fef08a'/%3E%3Crect x='17' y='6' width='7' height='2' fill='%23fef08a'/%3E%3C/svg%3E"
+    <title>YORKER — The Cricket Trivia Arcade</title>
+    <meta
+      name="description"
+      content="YORKER — The Cricket Trivia Arcade. Six balls. Six questions. One legendary over. Answer cricket trivia before the 25-second yorker strikes and score 1 to 6 runs by answer rarity."
     />
-    <title>YORKER — Six Balls. Six Questions. One Legendary Over.</title>
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="YORKER" />
+    <meta property="og:title" content="YORKER — The Cricket Trivia Arcade" />
+    <meta
+      property="og:description"
+      content="Six balls. Six questions. One legendary over. Beat the 25-second yorker and smash boundaries by naming rarer cricket answers."
+    />
+    <meta property="og:url" content="__SITE_URL__/" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="YORKER — The Cricket Trivia Arcade" />
+    <meta
+      name="twitter:description"
+      content="Six balls. Six questions. One legendary over. Beat the 25-second yorker and score runs based on cricket trivia rarity."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "YORKER",
+        "alternateName": "YORKER Cricket Trivia",
+        "description": "The Cricket Trivia Arcade. Six balls. Six questions. One legendary over.",
+        "url": "__SITE_URL__/"
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,7 +48,17 @@
     />
   </head>
   <body class="bg-[#07101f] text-slate-100 antialiased selection:bg-amber-400 selection:text-slate-950">
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>YORKER — The Cricket Trivia Arcade</h1>
+        <p>Six balls. Six questions. One legendary over.</p>
+        <p>
+          YORKER is a browser-based cricket trivia arcade game where every question represents one delivery.
+          Answer cricket questions within 25 seconds to score 1, 2, 3, 4, or 6 runs based on answer rarity,
+          or get bowled by a yorker when the clock expires. Choose between Daily Challenge and Competitive Super Over.
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

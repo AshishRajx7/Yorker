@@ -31,7 +31,7 @@ export function HomePage() {
           <div>
             <div className="mb-3 inline-flex items-center gap-2 border border-emerald-400/40 bg-emerald-500/15 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-300">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>16-Bit Cricket Trivia Arcade</span>
+              <span>The Cricket Trivia Arcade</span>
             </div>
 
             <h1 className="font-pixel text-2xl leading-relaxed text-amber-400 sm:text-4xl sm:leading-snug">
@@ -43,9 +43,9 @@ export function HomePage() {
             </p>
 
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-300 sm:text-base">
-              Step onto the floodlit pitch and face a six-ball over of cricket trivia.
-              Rarer answers smash bigger boundaries—from singles to lofted sixes—while
-              running down the clock unleashes a lethal yorker straight into your stumps.
+              YORKER is a browser-based cricket trivia arcade game where each question is one live delivery.
+              Answer before the 25-second clock hits zero—rarer picks smash bigger boundaries from 1 to 6 runs,
+              while running out of time sends a searing yorker straight into your stumps.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
