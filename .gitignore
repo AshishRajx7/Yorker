@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Production build & incremental compiler caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Internal research
+research/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

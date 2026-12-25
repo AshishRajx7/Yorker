@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: "Silkscreen", monospace;
+    --font-display: "Chakra Petch", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #07101f;
+    font-family: var(--font-display);
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-panel {
+  background: rgba(9, 18, 36, 0.92);
+  border: 2px solid #2b4470;
+  box-shadow:
+    0 4px 0 0 #02060f,
+    inset 0 1px 0 0 rgba(148, 197, 255, 0.14);
+}
+
+.pixel-btn {
+  box-shadow: 0 3px 0 0 #02060f;
+  transition: transform 80ms ease, box-shadow 80ms ease, filter 120ms ease;
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #02060f;
+}
+
+@keyframes shake-x {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake-x 0.32s ease-in-out;
+}
+
+@keyframes broadcast-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-broadcast-in {
+  animation: broadcast-pop 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
