@@ -1,4 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Navbar } from './components/layout/Navbar';
 import { SettingsModal } from './components/ui/SettingsModal';
 import { GamePage } from './pages/GamePage';
@@ -22,6 +24,8 @@ export function App() {
         </main>
         <SettingsModal />
       </div>
+      <Analytics />
+      <SpeedInsights />
     </BrowserRouter>
   );
 }
